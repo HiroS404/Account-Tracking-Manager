@@ -1,0 +1,20 @@
+# Environment files (passwords!)
+.env
+.env.local
+.env.production
+
+# C++ build artifacts
+build/
+vcpkg_installed/
+*.exe
+*.obj
+*.o
+
+# Temporary files
+temp_dir/
+
+# IDE cache
+.cache/
+compile_commands.json
+
+CLAUDE.md

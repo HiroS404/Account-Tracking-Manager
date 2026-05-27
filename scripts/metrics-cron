@@ -1,0 +1,8 @@
+# Metrics cron: schedule and command (edit this file, then restart metrics-cron to apply)
+# Format: minute hour day-of-month month day-of-week user command
+# Example: 0 2 * * * = daily at 02:00
+# Logs are written to /app/metrics.log inside the container
+# 0 2 * * * app cd /app && ./calculate_metrics >> /app/metrics.log 2>&1
+
+
+*/1 * * * * root /app/run-metrics-with-debug.sh

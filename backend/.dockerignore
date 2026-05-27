@@ -1,0 +1,9 @@
+build/
+vcpkg_installed/
+.git/
+*.o
+*.a
+*.so
+*.log
+.env
+.env.*

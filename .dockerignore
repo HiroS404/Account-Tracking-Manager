@@ -1,0 +1,17 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.nuxt/
+frontend/*.log
+
+# Backend
+backend/build/
+backend/vcpkg_installed/
+
+# General
+.git/
+*.log
+.env
+.env.*
